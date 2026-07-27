@@ -1,0 +1,29 @@
+1 - O versionamento do código é quando se separa versões do código de acordo com as alterações que foram feitas. Essa prática permite a criação de backups, facilitando a resolução de erros irreversíveis.
+
+2 - O comando git status checa a situação atual dos arquivos e do repositório.
+
+3 - O comando git remote origin vincula a pasta do sistema com o repositório git.
+
+4 - Um arquivo untracked é um arquivo que não foi adicionado ao repositório git.
+
+5 - O git add file adiciona apenas um arquivo, enquanto o git add . adiciona todas as alterações do repositório.
+
+6 - A flag -m serve para enviar uma mensagem (ou comentário), indicando o que foi adicionado ou alterado nesse commit.
+
+7 - Se o commit for enviado sem alguma mensagem, ele será enviado sem nenhuma mensagem.
+
+8 - git log.
+
+9 - Para vincular o repositório local ao repositório do GitHub.
+
+10 - O repositório local é o repositório que está na máquina cliente, enquanto o remoto é o que está na nuvem.
+
+11 - git push origin master.
+
+12 - Porque são mais simples, assim evitando que aconteçam erros ou alterações durante o transporte.
+
+13 - Ela serve para manter o sistema de controle de versão funcional.
+
+14 - O arquivo terá seu status como modified, ficando vermelho pois não foi commitado
+
+15 - git commit.
